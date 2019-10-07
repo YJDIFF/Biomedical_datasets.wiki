@@ -32,38 +32,22 @@ Welcome to the Biomedical_datasets wiki!
 |MRI|	IBSR20|	1997|	https://www.nitrc.org/projects/ibsr|public available|	Register requested|	20|	Brain|
 |MRI|	MICCAI 2008 MS lesion segmentation challenge| 	2008|	https://www.nitrc.org/projects/msseg/|public available|	Register requested|	43|	Brain|
 |MRI|	ISBI 2015 longitudinal MS lesion segmentation challenge| 	2015|http://iacl.ece.jhu.edu/index.php/MSChallenge|public available|	Register requested|	21|	Brain|
-MRI	BraTS-2018 (Menze et al. 2014)	2018	https://www.med.upenn.edu/sbia/brats2018.html
-public available	Register requested	461	Brain
-MRI	BraTS-2015 (Kistler et al. 2013)	2015	https://www.smir.ch/BRATS/Start2015
-No longer available	Register requested	274	Brain
-MRI	PROSTATEx-2 (LitJens et al. 2014)	2017	http://spiechallenges.cloudapp.net/competitions/7#learn_the_details
-public available	Register requested	162	Prostate
-MRI	2018 Atrial Segmentation Challenge	2018	http://atriaseg2018.cardiacatlas.org/
-No longer available	Register requested	154	cardiac
-MRI	SKI10 (Heimann et al. 2010)	2010	http://www.ski10.org/
-No longer available	unknown	150	Knee
-MRI	MRBrainS13 (Mendrik et al. 2015)	2013	https://mrbrains13.isi.uu.nl/
-No longer available	unknown		Brain
-MRI	MRBrainS18 (Mendrik et al. 2015)	2018	https://mrbrains18.isi.uu.nl/
-public available	Register requested	30	Brain
-MRI	CDEMRIS fibrosis scar challenge dataset (Karim et al. 2013)	2016	https://figshare.com/articles/CDEMRIS_fibrosis_scar_challenge_data_2012/4214532
-public available	Register not requested	60	cardiovascular
-MRI	ACDC challenge (Bernard et al. 2018)	2017	https://www.creatis.insa-lyon.fr/Challenge/acdc/index.html
-public available	Register requested	150	cardiac
-MRI	UK Digital Heart Project	2010	http://digital-heart.org
-public available	Register not requested	unknown	Heart
-MRI	iSeg 2017 Challenge (Wang et al. 2019)	2017	http://iseg2017.web.unc.edu/
-public available	Register requested	unknown	Brain
-MRI	IVDM3Seg (Chen et al. 2014)	2018	https://ivdm3seg.weebly.com/
-public available	Register requested	96	Intervertebral Disc
-MRI/CT	Medical Segmentation Decathlon (Simpson et al. 2019)	2019	http://medicaldecathlon.com/
-public available	Register not requested	2,633	Multi-organs
-MRI/CT	ISLES-2018 (Maier et al. 2015)	2018	http://www.isles-challenge.org/	public available	Register requested	95	Brain
-MRI/CT	VISCERAL-Anatomy3 (Jimenez-del-Toro et al. 2016)	2015	http://www.visceral.eu/benchmarks/
-public available	Register requested	20	Whole body
-Neuron	BigNeuron dataset (Ramanathan and Arvind 2016)	2016	https://www.osti.gov/biblio/1337390-bigneuron-dataset
-public available	Register not requested	unknown	Neuron
-US	CETUS: Left Ventricle Segmentation in 3D Echocardiography Algorithm Evaluation Platform (Bernard et al. 2016)	2014	https://www.creatis.insa-lyon.fr/EvaluationPlatform/CETUS/index.html
-public available	Register requested	45	cardiac
+|MRI|	BraTS-2018| 	2018|	https://www.med.upenn.edu/sbia/brats2018.html|public available|	Register requested|	461|	Brain|
+|MRI|	BraTS-2015| 	2015|	https://www.smir.ch/BRATS/Start2015|No longer available|	Register requested|	274|	Brain|
+|MRI|	PROSTATEx-2| 	2017|	http://spiechallenges.cloudapp.net/competitions/7#learn_the_details|public available|	Register requested|	162|	Prostate|
+|MRI|	2018 Atrial Segmentation Challenge|	2018|	http://atriaseg2018.cardiacatlas.org/|No longer available|	Register requested|	154|	cardiac|
+|MRI|	SKI10|	2010|	http://www.ski10.org/|No longer available|	unknown|	150|	Knee|
+|MRI|	MRBrainS13|	2013|	https://mrbrains13.isi.uu.nl/|No longer available|	unknown|		Brain|
+|MRI|	MRBrainS18|	2018|	https://mrbrains18.isi.uu.nl/||public available|	Register requested|	30|	Brain|
+|MRI|	CDEMRIS fibrosis scar challenge dataset|	2016|https://figshare.com/articles/CDEMRIS_fibrosis_scar_challenge_data_2012/4214532|public available|	Register not requested|	60|	cardiovascular|
+|MRI|	ACDC challenge|	2017|	https://www.creatis.insa-lyon.fr/Challenge/acdc/index.html|public available|	Register requested|	150|	cardiac|
+|MRI|	UK Digital Heart Project|	2010|	http://digital-heart.org|public available|	Register not requested|	unknown|	Heart|
+|MRI|	iSeg 2017 Challenge| 	2017|	http://iseg2017.web.unc.edu/|public available|	Register requested|	unknown|	Brain|
+|MRI|	IVDM3Seg|	2018|	https://ivdm3seg.weebly.com/|public available|	Register requested|	96|Intervertebral Disc|
+|MRI/CT|	Medical Segmentation Decathlon|	2019|	http://medicaldecathlon.com/|public available|	Register not requested|	2,633|	Multi-organs|
+|MRI/CT|	ISLES-2018| 2018|	http://www.isles-challenge.org/|	public available|	Register requested|	95|	Brain|
+|MRI/CT|	VISCERAL-Anatomy3| 	2015|	http://www.visceral.eu/benchmarks/|public available|	Register requested|	20|	Whole body|
+|Neuron|	BigNeuron dataset|	2016|	https://www.osti.gov/biblio/1337390-bigneuron-dataset|public available|	Register not requested|	unknown|	Neuron|
+|US|	CETUS: Left Ventricle Segmentation in 3D Echocardiography Algorithm Evaluation Platform|	2014|	https://www.creatis.insa-lyon.fr/EvaluationPlatform/CETUS/index.html|public available|	Register requested|	45|	cardiac|
 
 
