@@ -9,8 +9,8 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 | AP | MIT  |2008|	http://people.csail.mit.edu/drdaniel/mesh_animation/#data| public available|	Register not requested|	8|	3D Anthropometric|
 |AP|	CAESAR|	1999|	http://store.sae.org/caesar/#3dna|Commercial|	|	4400|	3D Anthropometric|
 |CBCT|	Dental CBCT data2-4|	2016|	https://figshare.com/articles/Data3/3404680|public available|	Register not requested|	3|	Dental|
-| |	 |https://figshare.com/articles/New_draft_item/3404647| |	 |	 |	 |
-| |	 |https://figshare.com/articles/Data4/3404683| |	 |	 |	 |
+| |	| |https://figshare.com/articles/New_draft_item/3404647| |	 |	 |	 |
+| |	| |https://figshare.com/articles/Data4/3404683| |	 |	 |	 |
 |CT|	SYNAPSE|	2015|	https://www.synapse.org/#|public available|	Register requested|	155|	Organs|
 |CT|	TCIA pancreas-CT|	2016|	https://wiki.cancerimagingarchive.net/display/Public/Pancreas-CT|public available|	Register not requested|	82|	Pancreas|
 |CT|	LiTs|	2017|	https://competitions.codalab.org/competitions/17094|public available|	Register requested|	201|	Liver and liver tumor|
