@@ -1,6 +1,6 @@
 Welcome to the Biomedical_datasets wiki!
 
-| First Header  | Second Header |
-| ------------- | ------------- |
+| Category  | Name | Public year  | Availability | Register  | Number | Parts  | Link |
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
