@@ -17,30 +17,21 @@ Welcome to the Biomedical_datasets wiki!
 |CT|	Computational Anatomy|		http://www.comp-anatomy.org/wiki/|Server not accessable|	unknown|	640|	Varying|
 |CT|	MICCAI SLiver07|	2007|	https://sliver07.grand-challenge.org/Home/|public available|	Register requested|	30|	Liver|
 |CT|	EXACT09 challenge|	2009|	http://image.diku.dk/exact/index.php?|public available|	Register requested|	75|	chest|
-|CT|	4D-Lung|	2019|	https://wiki.cancerimagingarchive.net/display/Public/4D-Lung|public available|	Register| not requested|	20|	Lung|
+|CT|	4D-Lung|	2019|	https://wiki.cancerimagingarchive.net/display/Public/4D-Lung|public available|	Register not requested|	20|	Lung|
 |MCS|	Xenopus Laevis stage series: complete| 	1994|	https://www.xenbase.org/anatomy/alldev.do|public available|	Register not requested|	112+|	Xenbase|
 |MCS|	ISBI 2013 (SNEMI3D)|	2013|	http://brainiac2.mit.edu/SNEMI3D/|public available|	Register requested|	2|	Mouse Cortex|
 |MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	http://brainiac2.mit.edu/isbi_challenge/|public available|	Register requested|	2|	
 |MCS|	3D confocal stacks of Arabidopsis thaliana|	2015|https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/|public available|	Register not requested|	1|	Arabidopsis thaliana|
-MCS	Alzheimer disease mouse models (Haft-Javaherian et al. 2018)	2018	https://doi.org/10.7298/X4FJ2F1D
-public available	Register not requested	unknown	Vessel, Vascular, Alzheimer’s disease
-MCS	Cell Tracking Benchmark and the Cell Segmentation Benchmark (Chenouard et al. 2014)	2012	http://celltrackingchallenge.net/
-public available	Register not requested	16+ sub-datasets	Cell
-MRI	ISLES-2015 (Maier et al., 2015)	2015	http://www.isles-challenge.org/ISLES2015/	public available	Register requested	64	Brain
-MRI	PROMISE12 (Litjens et al. 2013)	2012	https://promise12.grand-challenge.org/Home/
-public available	Register requested	80	Prostate
-MRI	HVSMR 2016 (Pace et al. 2015)	2016	http://segchd.csail.mit.edu/
-public available	Register not requested	20	Cardiovascular
-MRI	CANDI (Kennedy et al. 2012)	2008	https://www.nitrc.org/projects/candi_share/
-public available	Submit data request	103	Brain
-MRI	IBSR18	1997	https://www.nitrc.org/projects/ibsr
-public available	unknown	18	Brain
-MRI	IBSR20	1997	https://www.nitrc.org/projects/ibsr
-public available	Register requested	20	Brain
-MRI	MICCAI 2008 MS lesion segmentation challenge (Styner et al. 2008)	2008	https://www.nitrc.org/projects/msseg/
-public available	Register requested	43	Brain
-MRI	ISBI 2015 longitudinal MS lesion segmentation challenge (Carass et al. 2017)	2015	http://iacl.ece.jhu.edu/index.php/MSChallenge
-public available	Register requested	21	Brain
+|MCS|	Alzheimer disease mouse models|	2018|	https://doi.org/10.7298/X4FJ2F1D|public available|	Register not requested|	unknown|	Vessel, Vascular, Alzheimer’s disease|
+|MCS|	Cell Tracking Benchmark and the Cell Segmentation Benchmark| 	2012|	http://celltrackingchallenge.net/|public available|	Register not requested|	16+| sub-datasets|	Cell|
+|MRI|	ISLES-2015|	2015|	http://www.isles-challenge.org/ISLES2015/|	public available|	Register requested|	64|	Brain|
+|MRI|	PROMISE12| 	2012|	https://promise12.grand-challenge.org/Home/|public available|	Register requested|	80|	Prostate|
+|MRI|	HVSMR 2016|	2016|	http://segchd.csail.mit.edu/|public available|	Register not requested|	20|	Cardiovascular|
+|MRI|	CANDI| 	2008|	https://www.nitrc.org/projects/candi_share/|public available|	Submit data request|	103|	Brain|
+|MRI|	IBSR18|	1997|	https://www.nitrc.org/projects/ibsr|public available|	unknown|	18|	Brain|
+|MRI|	IBSR20|	1997|	https://www.nitrc.org/projects/ibsr|public available|	Register requested|	20|	Brain|
+|MRI|	MICCAI 2008 MS lesion segmentation challenge| 	2008|	https://www.nitrc.org/projects/msseg/|public available|	Register requested|	43|	Brain|
+|MRI|	ISBI 2015 longitudinal MS lesion segmentation challenge| 	2015|http://iacl.ece.jhu.edu/index.php/MSChallenge|public available|	Register requested|	21|	Brain|
 MRI	BraTS-2018 (Menze et al. 2014)	2018	https://www.med.upenn.edu/sbia/brats2018.html
 public available	Register requested	461	Brain
 MRI	BraTS-2015 (Kistler et al. 2013)	2015	https://www.smir.ch/BRATS/Start2015
