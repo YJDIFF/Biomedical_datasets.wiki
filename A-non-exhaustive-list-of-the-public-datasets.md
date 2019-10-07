@@ -8,7 +8,7 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 | AP  | SCAPE   |2005|  public available  | Register requested  | 71  | 3D Anthropometric  | https://ai.stanford.edu/~drago/Projects/scape/scape.html  |
 | AP | MIT  |2008|	 public available|	Register not requested|	8|	3D Anthropometric|http://people.csail.mit.edu/drdaniel/mesh_animation/#data|
 |AP|	CAESAR|	1999|	Commercial|	|	4400|	3D Anthropometric|http://store.sae.org/caesar/#3dna|
-|CBCT|	Dental CBCT data2-4|	2016|		Register not requested|	3|	Dental|https://figshare.com/articles/Data3/3404680|public available|
+|CBCT|	Dental CBCT data2-4|	2016|		Register not requested|	3|	Dental|public available|https://figshare.com/articles/Data3/3404680|
 | |	| | |	 |	 |	 |https://figshare.com/articles/New_draft_item/3404647|
 | |	| | |	 |	 |	 |https://figshare.com/articles/Data4/3404683|
 |CT|	SYNAPSE|	2015|		Register requested|	155|	Organs|https://www.synapse.org/#|public available|
