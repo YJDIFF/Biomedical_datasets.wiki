@@ -49,7 +49,7 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |MRI|	PROSTATEx-2| 	2017|	public available|	Register requested|	162|	Prostate|http://spiechallenges.cloudapp.net/competitions/7#learn_the_details|
 |MRI|	2018 Atrial Segmentation Challenge|	2018|	No longer available|	Register requested|	154|	Cardiac|http://atriaseg2018.cardiacatlas.org/|
 |MRI|	SKI10|	2010|	No longer available|	unknown|	150|	Knee|http://www.ski10.org/|
-|MRI|	MRBrainS13|	2013|	No longer available|	unknown|		Brain|https://mrbrains13.isi.uu.nl/|
+|MRI|	MRBrainS13|	2013|	No longer available|	unknown|	unknown|		Brain|https://mrbrains13.isi.uu.nl/|
 |MRI|	MRBrainS18|	2018|	public available|	Register requested|	30|	Brain|https://mrbrains18.isi.uu.nl/|
 |MRI|	CDEMRIS fibrosis scar challenge dataset|	2016|public available|	Register not requested|	60|	Cardiovascular|https://figshare.com/articles/CDEMRIS_fibrosis_scar_challenge_data_2012/4214532|
 |MRI|	ACDC challenge|	2017|	public available|	Register requested|	150|	Cardiac|https://www.creatis.insa-lyon.fr/Challenge/acdc/index.html|
