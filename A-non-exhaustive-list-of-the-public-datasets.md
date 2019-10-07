@@ -8,6 +8,9 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 | AP  | SCAPE   |2005|  public available  | Register requested  | 71  | 3D Anthropometric  | https://ai.stanford.edu/~drago/Projects/scape/scape.html  |
 | AP | MIT  |2008|	 public available|	Register not requested|	8|	3D Anthropometric|http://people.csail.mit.edu/drdaniel/mesh_animation/#data|
 |AP|	CAESAR|	1999|	Commercial|	|	4400|	3D Anthropometric|http://store.sae.org/caesar/#3dna|
+
+| Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |CBCT|	Dental CBCT data2-4|	2016|public available|		Register not requested|	3|	Dental|https://figshare.com/articles/Data3/3404680|
 | |	| | |	 |	 |	 |https://figshare.com/articles/New_draft_item/3404647|
 | |	| | |	 |	 |	 |https://figshare.com/articles/Data4/3404683|
@@ -21,12 +24,18 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |CT|	MICCAI SLiver07|	2007|	public available|	Register requested|	30|	Liver|https://sliver07.grand-challenge.org/Home/|
 |CT|	EXACT09 challenge|	2009|	public available|	Register requested|	75|	chest|http://image.diku.dk/exact/index.php?|
 |CT|	4D-Lung|	2019|	public available|	Register not requested|	20|	Lung|https://wiki.cancerimagingarchive.net/display/Public/4D-Lung|
+
+| Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |MCS|	Xenopus Laevis stage series: complete| 	1994|	public available|	Register not requested|	112+|	Xenbase|https://www.xenbase.org/anatomy/alldev.do|
 |MCS|	ISBI 2013 (SNEMI3D)|	2013|	public available|	Register requested|	2|	Mouse Cortex|http://brainiac2.mit.edu/SNEMI3D/|
 |MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	public available|	Register requested|	2|http://brainiac2.mit.edu/isbi_challenge/|	
 |MCS|	3D confocal stacks of Arabidopsis thaliana|	2015|public available|	Register not requested|	1|	Arabidopsis thaliana|https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/|
 |MCS|	Alzheimer disease mouse models|	2018|	public available|	Register not requested|	unknown|	Vessel, Vascular, Alzheimer’s disease|https://doi.org/10.7298/X4FJ2F1D|
 |MCS|	Cell Tracking Benchmark and the Cell Segmentation Benchmark| 	2012|	public available|	Register not requested|	16+| sub-datasets|	Cell|http://celltrackingchallenge.net/|
+
+| Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |MRI|	ISLES-2015|	2015|		public available|	Register requested|	64|	Brain|http://www.isles-challenge.org/ISLES2015/|
 |MRI|	PROMISE12| 	2012|	public available|	Register requested|	80|	Prostate|https://promise12.grand-challenge.org/Home/|
 |MRI|	HVSMR 2016|	2016|	public available|	Register not requested|	20|	Cardiovascular|http://segchd.csail.mit.edu/|
@@ -50,7 +59,13 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |MRI/CT|	Medical Segmentation Decathlon|	2019|	public available|	Register not requested|	2,633|	Multi-organs|http://medicaldecathlon.com/|
 |MRI/CT|	ISLES-2018| 2018|		public available|	Register requested|	95|	Brain|http://www.isles-challenge.org/|
 |MRI/CT|	VISCERAL-Anatomy3| 	2015|	public available|	Register requested|	20|	Whole body|http://www.visceral.eu/benchmarks/|
+
+| Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |Neuron|	BigNeuron dataset|	2016|	public available|	Register not requested|	unknown|	Neuron|https://www.osti.gov/biblio/1337390-bigneuron-dataset|
+
+| Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
+| ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |US|	CETUS: Left Ventricle Segmentation in 3D Echocardiography Algorithm Evaluation Platform|	2014|	public available|	Register requested|	45|	cardiac|https://www.creatis.insa-lyon.fr/EvaluationPlatform/CETUS/index.html|
 
 
