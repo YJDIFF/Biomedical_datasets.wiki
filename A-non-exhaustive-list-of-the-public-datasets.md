@@ -22,14 +22,14 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |CT|	KITS19| 	2019|	public available|	Register requested|	300|	Kidney and tumor|https://kits19.grand-challenge.org/home/|
 |CT|	Computational Anatomy|unknown|		Server not accessable|	unknown|	640|	Varying|http://www.comp-anatomy.org/wiki/|
 |CT|	MICCAI SLiver07|	2007|	public available|	Register requested|	30|	Liver|https://sliver07.grand-challenge.org/Home/|
-|CT|	EXACT09 challenge|	2009|	public available|	Register requested|	75|	chest|http://image.diku.dk/exact/index.php?|
+|CT|	EXACT09 challenge|	2009|	public available|	Register requested|	75|	Chest|http://image.diku.dk/exact/index.php?|
 |CT|	4D-Lung|	2019|	public available|	Register not requested|	20|	Lung|https://wiki.cancerimagingarchive.net/display/Public/4D-Lung|
 
 | Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
 | ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
 |MCS|	Xenopus Laevis stage series: complete| 	1994|	public available|	Register not requested|	112+|	Xenbase|https://www.xenbase.org/anatomy/alldev.do|
 |MCS|	ISBI 2013 (SNEMI3D)|	2013|	public available|	Register requested|	2|	Mouse Cortex|http://brainiac2.mit.edu/SNEMI3D/|
-|MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	public available|	Register requested|	2|http://brainiac2.mit.edu/isbi_challenge/|	
+|MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	public available|	Register requested|	2|Neurons|http://brainiac2.mit.edu/isbi_challenge/|	
 |MCS|	3D confocal stacks of Arabidopsis thaliana|	2015|public available|	Register not requested|	1|	Arabidopsis thaliana|https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/|
 |MCS|	Alzheimer disease mouse models|	2018|	public available|	Register not requested|	unknown|	Vessel, Vascular, Alzheimer’s disease|https://doi.org/10.7298/X4FJ2F1D|
 |MCS|	Cell Tracking Benchmark and the Cell Segmentation Benchmark| 	2012|	public available|	Register not requested|	16+| sub-datasets|	Cell|http://celltrackingchallenge.net/|
@@ -47,16 +47,16 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |MRI|	BraTS-2018| 	2018|	public available|	Register requested|	461|	Brain|https://www.med.upenn.edu/sbia/brats2018.html|
 |MRI|	BraTS-2015| 	2015|	No longer available|	Register requested|	274|	Brain|https://www.smir.ch/BRATS/Start2015|
 |MRI|	PROSTATEx-2| 	2017|	public available|	Register requested|	162|	Prostate|http://spiechallenges.cloudapp.net/competitions/7#learn_the_details|
-|MRI|	2018 Atrial Segmentation Challenge|	2018|	No longer available|	Register requested|	154|	cardiac|http://atriaseg2018.cardiacatlas.org/|
+|MRI|	2018 Atrial Segmentation Challenge|	2018|	No longer available|	Register requested|	154|	Cardiac|http://atriaseg2018.cardiacatlas.org/|
 |MRI|	SKI10|	2010|	No longer available|	unknown|	150|	Knee|http://www.ski10.org/|
 |MRI|	MRBrainS13|	2013|	No longer available|	unknown|		Brain|https://mrbrains13.isi.uu.nl/|
 |MRI|	MRBrainS18|	2018|	public available|	Register requested|	30|	Brain|https://mrbrains18.isi.uu.nl/|
-|MRI|	CDEMRIS fibrosis scar challenge dataset|	2016|public available|	Register not requested|	60|	cardiovascular|https://figshare.com/articles/CDEMRIS_fibrosis_scar_challenge_data_2012/4214532|
-|MRI|	ACDC challenge|	2017|	public available|	Register requested|	150|	cardiac|https://www.creatis.insa-lyon.fr/Challenge/acdc/index.html|
+|MRI|	CDEMRIS fibrosis scar challenge dataset|	2016|public available|	Register not requested|	60|	Cardiovascular|https://figshare.com/articles/CDEMRIS_fibrosis_scar_challenge_data_2012/4214532|
+|MRI|	ACDC challenge|	2017|	public available|	Register requested|	150|	Cardiac|https://www.creatis.insa-lyon.fr/Challenge/acdc/index.html|
 |MRI|	UK Digital Heart Project|	2010|	public available|	Register not requested|	unknown|	Heart|http://digital-heart.org|
 |MRI|	iSeg 2017 Challenge| 	2017|	public available|	Register requested|	unknown|	Brain|http://iseg2017.web.unc.edu/|
 |MRI|	IVDM3Seg|	2018|	public available|	Register requested|	96|Intervertebral Disc|https://ivdm3seg.weebly.com/|
-|MRI/CT|	Medical Segmentation Decathlon|	2019|	public available|	Register not requested|	2,633|	Multi-organs|http://medicaldecathlon.com/|
+|MRI/CT|	Medical Segmentation Decathlon|	2019|	public available|	Register not requested|	2,633|	Multi-Organs|http://medicaldecathlon.com/|
 |MRI/CT|	ISLES-2018| 2018|		public available|	Register requested|	95|	Brain|http://www.isles-challenge.org/|
 |MRI/CT|	VISCERAL-Anatomy3| 	2015|	public available|	Register requested|	20|	Whole body|http://www.visceral.eu/benchmarks/|
 
@@ -66,6 +66,6 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 
 | Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
 | ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
-|US|	CETUS: Left Ventricle Segmentation in 3D Echocardiography Algorithm Evaluation Platform|	2014|	public available|	Register requested|	45|	cardiac|https://www.creatis.insa-lyon.fr/EvaluationPlatform/CETUS/index.html|
+|US|	CETUS: Left Ventricle Segmentation in 3D Echocardiography Algorithm Evaluation Platform|	2014|	public available|	Register requested|	45|	Cardiac|https://www.creatis.insa-lyon.fr/EvaluationPlatform/CETUS/index.html|
 
 
