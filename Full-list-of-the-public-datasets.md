@@ -8,35 +8,20 @@ Welcome to the Biomedical_datasets wiki!
 |CBCT|	Dental CBCT data2-4|	2016|	https://figshare.com/articles/Data3/3404680|public available|	Register not requested|	3|	Dental|
 |CBCT|	Dental CBCT data2-4|	2016|https://figshare.com/articles/New_draft_item/3404647|public available|	Register not requested|	3|	Dental|
 |CBCT|	Dental CBCT data2-4|	2016|https://figshare.com/articles/Data4/3404683public| available|	Register not requested|	3|	Dental|
-public available	Register not requested	3	Dental
-CT	SYNAPSE	2015	https://www.synapse.org/#
-public available	Register requested	155	Organs
-CT	TCIA pancreas-CT (Roth et al. 2016)	2016	https://wiki.cancerimagingarchive.net/display/Public/Pancreas-CT
-public available	Register not requested	82	Pancreas
- CT	LiTs	2017	https://competitions.codalab.org/competitions/17094
-public available	Register requested	201	Liver and liver tumor
-CT	3DIRCADb-01	unknown	https://www.ircad.fr/research/3d-ircadb-01/
-public available	Register not requested	20	Liver and liver tumor
-CT	3DIRCADb-02	unknown	https://www.ircad.fr/research/3d-ircadb-02/
-public available	Register not requested	2	Human Body
-CT	KITS19 (Heller et al. 2019)	2019	https://kits19.grand-challenge.org/home/
-public available	Register requested	300	Kidney and tumor
-CT	Computational Anatomy		http://www.comp-anatomy.org/wiki/
-Server not accessable	unknown	640	Varying
-CT	MICCAI SLiver07 (Heimann et al. 2009)	2007	https://sliver07.grand-challenge.org/Home/
-public available	Register requested	30	Liver
-CT	EXACT09 challenge (Lo et al. 2012)	2009	http://image.diku.dk/exact/index.php?
-public available	Register requested	75	chest
-CT	4D-Lung (Balik et al. 2013)	2019	https://wiki.cancerimagingarchive.net/display/Public/4D-Lung
-public available	Register not requested	20	Lung
-MCS	Xenopus Laevis stage series: complete (Karimi et al. 2018)	1994	https://www.xenbase.org/anatomy/alldev.do
-public available	Register not requested	112+	Xenbase
-MCS	ISBI 2013 (SNEMI3D) (Kasthuri et al. 2015)	2013	http://brainiac2.mit.edu/SNEMI3D/
-public available	Register requested	2	Mouse Cortex
-MCS	ISBI 2012 segmentation of Neuronal structures (Arganda-Carreras et al. 2015; Cardona et al. 2010)	2012	http://brainiac2.mit.edu/isbi_challenge/
-public available	Register requested	2	Drosophila first instar larva ventral nerve cord (VNC)
-MCS	3D confocal stacks of Arabidopsis thaliana (Stegmaier et al. 2016)	2015	https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/
-public available	Register not requested	1	Arabidopsis thaliana
+|CT|	SYNAPSE|	2015|	https://www.synapse.org/#|public available|	Register requested|	155|	Organs|
+|CT|	TCIA pancreas-CT|	2016|	https://wiki.cancerimagingarchive.net/display/Public/Pancreas-CT|public available|	Register not requested|	82|	Pancreas|
+|CT|	LiTs|	2017|	https://competitions.codalab.org/competitions/17094|public available|	Register requested|	201|	Liver and liver tumor|
+|CT|	3DIRCADb-01|	unknown|	https://www.ircad.fr/research/3d-ircadb-01/|public available|	Register not requested|	20|	Liver and liver tumor|
+|CT|	3DIRCADb-02|	unknown|	https://www.ircad.fr/research/3d-ircadb-02/|public available|	Register not requested|	2|	Human Body|
+|CT|	KITS19| 	2019|	https://kits19.grand-challenge.org/home/|public available|	Register requested|	300|	Kidney and tumor|
+|CT|	Computational Anatomy|		http://www.comp-anatomy.org/wiki/|Server not accessable|	unknown|	640|	Varying|
+|CT|	MICCAI SLiver07|	2007|	https://sliver07.grand-challenge.org/Home/|public available|	Register requested|	30|	Liver|
+|CT|	EXACT09 challenge|	2009|	http://image.diku.dk/exact/index.php?|public available|	Register requested|	75|	chest|
+|CT|	4D-Lung|	2019|	https://wiki.cancerimagingarchive.net/display/Public/4D-Lung|public available|	Register| not requested|	20|	Lung|
+|MCS|	Xenopus Laevis stage series: complete| 	1994|	https://www.xenbase.org/anatomy/alldev.do|public available|	Register not requested|	112+|	Xenbase|
+|MCS|	ISBI 2013 (SNEMI3D)|	2013|	http://brainiac2.mit.edu/SNEMI3D/|public available|	Register requested|	2|	Mouse Cortex|
+|MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	http://brainiac2.mit.edu/isbi_challenge/|public available|	Register requested|	2|	
+|MCS|	3D confocal stacks of Arabidopsis thaliana|	2015|https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/|public available|	Register not requested|	1|	Arabidopsis thaliana|
 MCS	Alzheimer disease mouse models (Haft-Javaherian et al. 2018)	2018	https://doi.org/10.7298/X4FJ2F1D
 public available	Register not requested	unknown	Vessel, Vascular, Alzheimer’s disease
 MCS	Cell Tracking Benchmark and the Cell Segmentation Benchmark (Chenouard et al. 2014)	2012	http://celltrackingchallenge.net/
