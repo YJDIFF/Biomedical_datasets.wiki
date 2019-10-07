@@ -11,7 +11,7 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |CBCT|	Dental CBCT data2-4|	2016|public available|		Register not requested|	3|	Dental|https://figshare.com/articles/Data3/3404680|
 | |	| | |	 |	 |	 |https://figshare.com/articles/New_draft_item/3404647|
 | |	| | |	 |	 |	 |https://figshare.com/articles/Data4/3404683|
-|CT|	SYNAPSE|	2015|		Register requested|	155|	Organs|https://www.synapse.org/#|public available|
+|CT|	SYNAPSE|	2015|public available|		Register requested|	155|	Organs|https://www.synapse.org/#|
 |CT|	TCIA pancreas-CT|	2016|	public available|	Register not requested|	82|	Pancreas|https://wiki.cancerimagingarchive.net/display/Public/Pancreas-CT|
 |CT|	LiTs|	2017|	public available|	Register requested|	201|	Liver and liver tumor|https://competitions.codalab.org/competitions/17094|
 |CT|	3DIRCADb-01|	unknown|	public available|	Register not requested|	20|	Liver and liver tumor|https://www.ircad.fr/research/3d-ircadb-01/|
