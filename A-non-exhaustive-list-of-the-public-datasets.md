@@ -32,7 +32,7 @@ Appendix C A non-exhaustive list of the public datasets. AP: Anthropometric; US:
 |MCS|	ISBI 2012 segmentation of Neuronal structures|	2012|	public available|	Register requested|	2|Neurons|http://brainiac2.mit.edu/isbi_challenge/|	
 |MCS|	3D confocal stacks of Arabidopsis thaliana|	2015|public available|	Register not requested|	1|	Arabidopsis thaliana|https://bitbucket.org/jstegmaier/embryomicsbenchmark/downloads/|
 |MCS|	Alzheimer disease mouse models|	2018|	public available|	Register not requested|	unknown|	Vessel, Vascular, Alzheimer’s disease|https://doi.org/10.7298/X4FJ2F1D|
-|MCS|	Cell Tracking Benchmark and the Cell Segmentation Benchmark| 	2012|	public available|	Register not requested|	16+| sub-datasets|	Cell|http://celltrackingchallenge.net/|
+|MCS|	Cell Tracking Benchmark and the Cell Segmentation Benchmark| 	2012|	public available|	Register not requested|	16+ sub-datasets|	Cell|http://celltrackingchallenge.net/|
 
 | Category  | Name |Public year| Availability | Register  | Number of samples | Content  | Link   | 
 | ------------- | ------------- |------------- | ------------- |------------- | ------------- |------------- | ------------- |
